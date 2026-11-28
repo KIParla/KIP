@@ -45,28 +45,17 @@ Linear files in [`linear-enriched/`](./linear-enriched/) and [`linear-orthograph
 
 ## Metadata
 
-Each participant and each conversation are associated to a series of metadata, that can be found in the
-[`metadata/participants.tsv`](metadata/participants.tsv) and [`metadata/conversations.tsv`](metadata/conversations.tsv) fils.
-Metadata is to be interpreted as follows:
+Metadata are in `metadata/participants.tsv` and `metadata/conversations.tsv`. The shared core, the derived fields and all values are described in the [KIParla metadata reference](https://kiparla.github.io/docs-site/portal/1.0/metadata.html).
 
-1. Participants metadata:
-    - `code`: unique anonymized 5-char identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `_`. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person.
-    - `gender`: either `M` for masculine or `F` for feminine
-    - `age-range`: 5 years range including the participant’s age.
-    - `school-region`: Italian region[^1] where the participant has completed their schooling. If outside Italy, the label `estero` is used.
-    - `occupation`: occupation of the participant, according to [ISTAT categories](https://professioni.istat.it/). For more information see [occupation label](./occupation-levels.md). In this module, participants whose occupation is `2-Professionals` are all University level professors (Istat category 2.6.1).
-    - Additionally, the [`metadata/participants.tsv`](metadata/participants.tsv) also contains a `conversations` colum that summarizes the conversations in which the participant appears.
+In addition to the shared core, KIP uses:
 
-2. Conversations metadata:
-   - `code`: unique identifier for conversation
-   - `type`: type of interaction, one of `exam`, `free-conversation`, `lecture`, `office-hours` (i.e., professor - student meetings), `semistructured-interview`
-   - `duration`: duration of the conversation, expressed in `hh:mm:ss` format
-   - `participants-number`: number of participants in the conversation
-   - `year`: year of collection
-   - `collection-point`: two-letter code of the collection area: `BO` for Bologna or `TO` for Turin.
-   - Additionally, the [`metadata/conversations.tsv`](metadata/conversations.tsv) also contains a `participants` field that recaps the codes of the participants to that conversation
+| File | Field | In this module |
+| --- | --- | --- |
+| participants | `school-region` | Region of schooling. |
+| conversations | `collection-point` | `BO` (Bologna) or `TO` (Turin). |
 
-[^1]: `abruzzo`, `basilicata`, `calabria`, `campania`, `emilia-romagna`, `friuli-venezia-giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `trentino-alto-adige`, `umbria`, `valle-d-aosta`, `veneto`
+- All participants with occupation `2-Professionals` are university professors (ISTAT category 2.6.1).
+- `study-level` is derived from the occupation: `phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`.
 
 ## CSVW metadata
 

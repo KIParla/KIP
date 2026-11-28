@@ -45,29 +45,20 @@ Linear files in link:./linear-jefferson/[`linear-jefferson/`] and link:./linear-
 
 == Metadata
 
-Each participant and each conversation are associated to a series of metadata, that can be found in the
-link:metadata/participants.tsv[`metadata/participants.tsv`] and link:metadata/conversations.tsv[`metadata/conversations.tsv`] fils.
-Metadata is to be interpreted as follows:
+Metadata are in `metadata/participants.tsv` and `metadata/conversations.tsv`. The shared core, the derived fields and all values are described in xref:portal::metadata.adoc[KIParla metadata].
 
-. Participants metadata:
- ** `code`: unique anonymized 5-char identifier for each participant. Unknown, occasional participants
-  to conversations are associated with a special `???` code.
- ** `gender`: either `M` for masculine or `F` for feminine
- ** `age-range`: 5 years range including the participant's age.
- ** `school-region`: Italian regionfootnote:1[`abruzzo`, `basilicata`, `calabria`, `campania`, `emilia-romagna`, `friuli-venezia-giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `trentino-alto-adige`, `umbria`, `valle-d-aosta`, `veneto`] where the participant has completed their schooling. If outside Italy, the label `estero` is used.
- ** `occupation`: occupation of the participant, according to https://professioni.istat.it/[ISTAT categories]. For more information see xref:./occupation-levels.adoc[occupation label]. In this module, participants whose occupation is `2-Professionals` are all University level professors (Istat category 2.6.1).
- ** Additionally, the link:metadata/participants.tsv[`metadata/participants.tsv`] also contains a `conversations` colum that summarizes the conversations in which the participant appears.
-. Conversations metadata:
- ** `code`: unique identifier for conversation
- ** `type`: type of interaction, one of `exam`, `free-conversation`, `lecture`, `office-hours` (i.e., professor - student meetings), `semistructured-interview`
- ** `duration`: duration of the conversation, expressed in `hh:mm:ss` format
- ** `participants-number`: number of participants in the conversation
- ** `participants-relationship`: relation, either symmetric or asymmetric, holding among speakers
- ** `moderator`: presence of a moderator
- ** `topic`: either free or fixed
- ** `year`: year of collection
- ** `collection-point`: two-letter code of the collection area: `BO` for Bologna or `TO` for Turin.
- ** Additionally, the link:metadata/conversations.tsv[`metadata/conversations.tsv`] also contains a `participants` field that recaps the codes of the participants to that conversation
+In addition to the shared core, KIP uses:
+
+[cols="1,2,4",options="header"]
+|===
+| File | Field | In this module
+
+| participants | `school-region` | Region of schooling.
+| conversations | `collection-point` | `BO` (Bologna) or `TO` (Turin).
+|===
+
+* All participants with occupation `2-Professionals` are university professors (ISTAT category 2.6.1).
+* `study-level` is derived from the occupation: `phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`.
 
 == Verticalized content
 
