@@ -1,6 +1,6 @@
 name: KIP
 title: KIP
-version: '3.0.2'
+version: '3.0.3'
 prerelease: true
 nav:
   - modules/ROOT/nav.adoc
