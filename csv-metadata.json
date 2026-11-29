@@ -110,6 +110,11 @@
             "titles": "age-range",
             "null": "N/A",
             "dc:description": "5-year bucket, e.g. 21-25."
+          },
+          {
+            "name": "study-level",
+            "titles": "study-level",
+            "null": "N/A"
           }
         ],
         "foreignKeys": [

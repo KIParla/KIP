@@ -1,5 +1,14 @@
 = Changelog
 
+== v3.0.4 (2026-11-29)
+
+=== What's Changed
+
+* Added derived `study-level` column to `metadata/participants.tsv` (`phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`, `N/A` otherwise) and updated `csv-metadata.json`, `README.md`, and `docs/`.
+* Replaced legacy `_` placeholder values with `N/A` in `metadata/participants.tsv`.
+
+link:https://github.com/KIParla/KIP/compare/v3.0.3...v3.0.4[Full Changelog]
+
 == v3.0.3 (2026-11-29)
 
 === What's Changed

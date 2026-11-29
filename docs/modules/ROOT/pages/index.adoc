@@ -56,6 +56,7 @@ Metadata is to be interpreted as follows:
  ** `age-range`: 5 years range including the participant's age.
  ** `school-region`: Italian regionfootnote:1[`abruzzo`, `basilicata`, `calabria`, `campania`, `emilia-romagna`, `friuli-venezia-giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `trentino-alto-adige`, `umbria`, `valle-d-aosta`, `veneto`] where the participant has completed their schooling. If outside Italy, the label `estero` is used.
  ** `occupation`: occupation of the participant, according to https://professioni.istat.it/[ISTAT categories]. For more information see xref:./occupation-levels.adoc[occupation label]. In this module, participants whose occupation is `2-Professionals` are all University level professors (Istat category 2.6.1).
+ ** `study-level`: derived from `occupation` (`phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`, `N/A` otherwise).
  ** Additionally, the link:metadata/participants.tsv[`metadata/participants.tsv`] also contains a `conversations` colum that summarizes the conversations in which the participant appears.
 . Conversations metadata:
  ** `code`: unique identifier for conversation

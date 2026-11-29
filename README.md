@@ -50,11 +50,12 @@ Each participant and each conversation are associated to a series of metadata, t
 Metadata is to be interpreted as follows:
 
 1. Participants metadata:
-    - `code`: unique anonymized 5-char identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `_`. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person.
+    - `code`: unique anonymized 5-char identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `N/A`. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person.
     - `gender`: either `M` for masculine or `F` for feminine
     - `age-range`: 5 years range including the participant’s age.
     - `school-region`: Italian region[^1] where the participant has completed their schooling. If outside Italy, the label `estero` is used.
     - `occupation`: occupation of the participant, according to [ISTAT categories](https://professioni.istat.it/). For more information see [occupation label](./occupation-levels.md). In this module, participants whose occupation is `2-Professionals` are all University level professors (Istat category 2.6.1).
+    - `study-level`: derived from `occupation` (`phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`, `N/A` otherwise).
     - Additionally, the [`metadata/participants.tsv`](metadata/participants.tsv) also contains a `conversations` colum that summarizes the conversations in which the participant appears.
 
 2. Conversations metadata:
