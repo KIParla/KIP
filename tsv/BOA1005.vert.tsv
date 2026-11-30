@@ -537,7 +537,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 83-12	BO026	83	_	_	12	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 83-13	BO026	83	_	_	13	trova	trova	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 83-14	BO026	83	_	_	14	ken	ken	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-83-15	BO026	83	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+83-15	BO026	83	_	_	15	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(31)
 83-16	BO026	83	_	_	16	hyland.	hyland	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=230.265	_	_	_	_
 84-0	BO033	84	_	_	0	[okay].	okay	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=229.11|End=229.591	_	_	_	0-4(31)
 85-0	BO026	85	_	_	0	sia	sia	_	_	_	_	_	linguistic	_	_	_	Begin=230.886	_	_	_	_

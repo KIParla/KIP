@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-10-14T19:18:30+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+<ANNOTATION_DOCUMENT AUTHOR="kiparla-tools" DATE="2026-11-30T16:26:19+00:00" FORMAT="3.0" VERSION="3.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
     <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
         <MEDIA_DESCRIPTOR MEDIA_URL="BOD2007.mp3" MIME_TYPE="audio/mpeg" RELATIVE_MEDIA_URL="BOD2007.mp3" />
     </HEADER>
@@ -6305,7 +6305,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a446" ANNOTATION_REF="a445">
-                <ANNOTATION_VALUE>poi si sembra anche abbastanza &gt;cioè&lt; (.) magari con mia sorella: (.) avrebbero cambiato idea (.) però::</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>poi si sembra anche abbastanza &gt;cioè&lt; (.) magari con mia sorella: (.) avrebbero cambiato idea [(.)] però::</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6465,7 +6465,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a550" ANNOTATION_REF="a549">
-                <ANNOTATION_VALUE>no ma coi miei::&gt;coi miei amici&lt; stavamo pensando di andare a abitare:: cioè sempre qui a @nomepaese, (.) però in casa:: in casa per conto [nostro],</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>no ma coi miei::&gt;coi miei amici&lt; stavamo pensando di andare a abitare:: cioè sempre qui a @nomepaese, [(.)] però in casa:: in casa per conto [nostro],</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -6800,7 +6800,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a790" ANNOTATION_REF="a789">
-                <ANNOTATION_VALUE>ci troviamo spesso da mia nonna, (.) giù perché alla fine il piano [terra] è si, abbastanza spazioso,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>ci troviamo spesso da mia nonna, [(.)] giù perché alla fine il piano [terra] è si, abbastanza spazioso,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7170,7 +7170,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1032" ANNOTATION_REF="a1031">
-                <ANNOTATION_VALUE>però comunque a lettere siamo un po' più fortunati perché riusciamo a darli anche durante l'anno (.) cioè ho appelli a ottobre, novembre,</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>però comunque a lettere siamo un po' più fortunati perché riusciamo a darli anche durante l'anno [(.)] cioè ho appelli a ottobre, novembre,</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>
@@ -7180,7 +7180,7 @@
         </ANNOTATION>
         <ANNOTATION>
             <REF_ANNOTATION ANNOTATION_ID="a1040" ANNOTATION_REF="a1039">
-                <ANNOTATION_VALUE>cioè mi manc~ dopo se riesco a dare sti due qua a settembre dopo me ne mancano due (.) quindi insomma (.) mh</ANNOTATION_VALUE>
+                <ANNOTATION_VALUE>cioè mi manc~ dopo se riesco a dare sti due qua a settembre dopo me ne mancano due [(.)] quindi insomma (.) mh</ANNOTATION_VALUE>
             </REF_ANNOTATION>
         </ANNOTATION>
         <ANNOTATION>

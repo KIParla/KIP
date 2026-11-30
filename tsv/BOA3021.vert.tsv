@@ -4369,7 +4369,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 801-9	BO156	801	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 801-10	BO156	801	_	_	10	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 801-11	BO156	801	_	_	11	sa	sa	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-801-12	BO156	801	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+801-12	BO156	801	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(229)
 801-13	BO156	801	_	_	13	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 801-14	BO156	801	_	_	14	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 801-15	BO156	801	_	_	15	pallina	pallina	_	_	_	_	_	linguistic	_	_	_	End=1673.38	_	_	_	_

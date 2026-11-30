@@ -707,7 +707,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 90-1	BO088	90	_	_	1	bri~	bri~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 90-2	BO088	90	_	_	2	no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=318.752	_	_	_	_
 91-0	BO087	91	_	_	0	<evangeliario>	evangeliario	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=320.961	_	Slow=0-12	_	_
-91-1	BO087	91	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+91-1	BO087	91	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(17)
 91-2	BO087	91	_	_	2	evangeliario.	evangeliario	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=324.053	_	_	_	_
 92-0	BO088	92	_	_	0	[ah].	ah	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=322.568|End=322.944	_	_	_	0-2(17)
 93-0	BO087	93	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=325.702	_	_	_	_
@@ -1163,7 +1163,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 148-7	BO087	148	_	_	7	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 148-8	BO087	148	_	_	8	titoli	titoli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 148-9	BO087	148	_	_	9	rispetto	rispetto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-148-10	BO087	148	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+148-10	BO087	148	_	_	10	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(29)
 148-11	BO087	148	_	_	11	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 148-12	BO087	148	_	_	12	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 148-13	BO087	148	_	_	13	nonantolana	nonantolana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1176,7 +1176,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 150-4	BO087	150	_	_	4	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-5	BO087	150	_	_	5	presto	presto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-6	BO087	150	_	_	6	a,	a	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-150-7	BO087	150	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+150-7	BO087	150	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(30)
 150-8	BO087	150	_	_	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-9	BO087	150	_	_	9	raggiungere	raggiungere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 150-10	BO087	150	_	_	10	dimensioni	dimensioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1343,7 +1343,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 176-9	BO087	176	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 176-10	BO087	176	_	_	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 176-11	BO087	176	_	_	11	la	la	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-176-12	BO087	176	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+176-12	BO087	176	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(34)
 176-13	BO087	176	_	_	13	compilazione	compilazione	_	_	_	_	_	linguistic	_	_	_	End=668.581	_	_	_	_
 177-0	BO088	177	_	_	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=666.859	_	_	_	0-2(34)
 177-1	BO088	177	_	_	1	stesura	stesura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(34)

@@ -1575,7 +1575,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 222-12	BO052	222	_	_	12	avrebbero	avrebbero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 222-13	BO052	222	_	_	13	cambiato	cambiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 222-14	BO052	222	_	_	14	idea	idea	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-222-15	BO052	222	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+222-15	BO052	222	_	_	15	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(53)
 222-16	BO052	222	_	_	16	però::	però	_	_	_	_	_	linguistic	_	_	_	End=528.699	3x2	_	_	_
 223-0	BO049	223	_	_	0	[°sì°]	sì	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=527.72|End=528.364	_	_	_	0-2(53)
 224-0	BO052	224	_	_	0	>cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=529.801	_	Fast=0-4	_	_
@@ -2053,7 +2053,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 274-14	BO052	274	_	_	14	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-15	BO052	274	_	_	15	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-16	BO052	274	_	_	16	@nomepaese,	@nomepaese	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes|Anonymized=Yes	_	_	_	_	_	_
-274-17	BO052	274	_	_	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+274-17	BO052	274	_	_	17	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(181)
 274-18	BO052	274	_	_	18	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-19	BO052	274	_	_	19	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-20	BO052	274	_	_	20	casa::	casa	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
@@ -2062,8 +2062,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 274-23	BO052	274	_	_	23	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-24	BO052	274	_	_	24	conto	conto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 274-25	BO052	274	_	_	25	[nostro],	nostro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=693.438	_	_	_	0-6(67)
-275-0	BO049	275	_	_	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=690.519|End=690.988	_	_	_	0-2(67)
-276-0	BO049	276	_	_	0	[sì],	sì	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=693.158|End=693.437	_	_	_	0-2(68)
+275-0	BO049	275	_	_	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=690.519|End=690.988	_	_	_	0-2(181)
+276-0	BO049	276	_	_	0	[sì],	sì	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=693.158|End=693.437	_	_	_	0-2(67)
 277-0	BO052	277	_	_	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=694.121	0x2	_	_	_
 277-1	BO052	277	_	_	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 277-2	BO052	277	_	_	2	alcuni	alcuni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3059,7 +3059,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 394-3	BO052	394	_	_	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-4	BO052	394	_	_	4	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-5	BO052	394	_	_	5	nonna,	nonna	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
-394-6	BO052	394	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+394-6	BO052	394	_	_	6	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(108)
 394-7	BO052	394	_	_	7	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-8	BO052	394	_	_	8	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-9	BO052	394	_	_	9	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3362,7 +3362,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 424-20	BO049	424	_	_	20	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(123)
 424-21	BO049	424	_	_	21	fuori]	fuori	_	_	_	_	_	linguistic	_	_	_	End=1082.145	_	_	_	0-5(123)
 425-0	BO052	425	_	_	0	[no::	no	_	_	_	_	_	linguistic	_	_	_	Begin=1079.095	1x2	_	_	_
-425-1	BO052	425	_	_	1	[risata]	risata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+425-1	BO052	425	_	_	1	[risata]	risata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(123)
 425-2	BO052	425	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 425-3	BO052	425	_	_	3	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 425-4	BO052	425	_	_	4	fuori	fuori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4302,7 +4302,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 515-14	BO052	515	_	_	14	durante	durante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 515-15	BO052	515	_	_	15	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 515-16	BO052	515	_	_	16	anno	anno	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-515-17	BO052	515	_	_	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+515-17	BO052	515	_	_	17	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(182)
 515-18	BO052	515	_	_	18	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 515-19	BO052	515	_	_	19	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 515-20	BO052	515	_	_	20	appelli	appelli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4342,7 +4342,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 519-15	BO052	519	_	_	15	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 519-16	BO052	519	_	_	16	mancano	mancano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 519-17	BO052	519	_	_	17	due	due	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-519-18	BO052	519	_	_	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+519-18	BO052	519	_	_	18	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(149)
 519-19	BO052	519	_	_	19	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 519-20	BO052	519	_	_	20	insomma	insomma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
 519-21	BO052	519	_	_	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_

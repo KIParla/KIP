@@ -2272,8 +2272,8 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 208-9	TO046	208	_	_	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-10	TO046	208	_	_	10	gioco,	gioco	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 208-11	TO046	208	_	_	11	essendo	essendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-208-12	TO046	208	_	_	12	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(85)
-208-13	TO046	208	_	_	13	a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(85)
+208-12	TO046	208	_	_	12	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(84)
+208-13	TO046	208	_	_	13	a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(84)
 208-14	TO046	208	_	_	14	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-15	TO046	208	_	_	15	anno	anno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-16	TO046	208	_	_	16	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -2283,7 +2283,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 208-20	TO046	208	_	_	20	saggio,	saggio	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
 208-21	TO046	208	_	_	21	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-22	TO046	208	_	_	22	tutta	tutta	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-208-23	TO046	208	_	_	23	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+208-23	TO046	208	_	_	23	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(85)
 208-24	TO046	208	_	_	24	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-25	TO046	208	_	_	25	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 208-26	TO046	208	_	_	26	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3631,7 +3631,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 348-10	TO046	348	_	_	10	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-11	TO046	348	_	_	11	ta:nti.	tanti	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	1x1	_	_	_
 348-12	TO046	348	_	_	12	quindi::	quindi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	5x2	_	_	_
-348-13	TO046	348	_	_	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+348-13	TO046	348	_	_	13	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(137)
 348-14	TO046	348	_	_	14	da[ranno::]	daranno	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	2-7(138)
 348-15	TO046	348	_	_	15	daranno	daranno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-16	TO046	348	_	_	16	modo	modo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -3832,7 +3832,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 614-9	BO096	614	_	_	9	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 614-10	BO096	614	_	_	10	charlie	charlie	_	_	_	_	_	linguistic	_	_	_	End=2626.943	_	_	_	_
 615-0	BO096	615	_	_	0	in	in	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=2627.708	_	_	_	_
-615-1	BO096	615	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+615-1	BO096	615	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(22)
 615-2	BO096	615	_	_	2	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 615-3	BO096	615	_	_	3	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 615-4	BO096	615	_	_	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

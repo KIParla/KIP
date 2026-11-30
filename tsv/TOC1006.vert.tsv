@@ -1366,7 +1366,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 134-15	TO024	134	_	_	15	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-16	TO024	134	_	_	16	dharma	dharma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-17	TO024	134	_	_	17	la:	la	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x1	_	_	_
-134-18	TO024	134	_	_	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+134-18	TO024	134	_	_	18	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(40)
 134-19	TO024	134	_	_	19	ciò	ciò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-20	TO024	134	_	_	20	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 134-21	TO024	134	_	_	21	viene	viene	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
@@ -1712,7 +1712,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 168-0	TO024	168	_	_	0	sì,	sì	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=827.208	_	_	_	_
 168-1	TO024	168	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 168-2	TO024	168	_	_	2	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	_
-168-3	TO024	168	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+168-3	TO024	168	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(47)
 168-4	TO024	168	_	_	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 168-5	TO024	168	_	_	5	scrivo	scrivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 168-6	TO024	168	_	_	6	qua,	qua	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_

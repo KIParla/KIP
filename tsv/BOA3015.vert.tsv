@@ -4093,7 +4093,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 416-3	BO086	416	_	_	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 416-4	BO086	416	_	_	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 416-5	BO086	416	_	_	5	conoscere::	conoscere	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	8x2	_	_	_
-416-6	BO086	416	_	_	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+416-6	BO086	416	_	_	6	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(91)
 416-7	BO086	416	_	_	7	igor.	igor	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1375.876	_	_	_	_
 417-0	BO115	417	_	_	0	[igor].	igor	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1375.091|End=1375.563	_	_	_	0-4(91)
 418-0	BO086	418	_	_	0	leo?	leo	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=1376.615|End=1377.12	_	_	_	_

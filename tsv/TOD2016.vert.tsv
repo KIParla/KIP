@@ -289,7 +289,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 52-12	TO071	52	_	_	12	nei	nei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-13	TO071	52	_	_	13	diversi	diversi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-14	TO071	52	_	_	14	annunci	annunci	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-52-15	TO071	52	_	_	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+52-15	TO071	52	_	_	15	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(14)
 52-16	TO071	52	_	_	16	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-17	TO071	52	_	_	17	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 52-18	TO071	52	_	_	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2218,7 +2218,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 428-0	TO080	428	_	_	0	forse	forse	_	_	_	_	_	linguistic	_	_	_	Begin=802.397	_	_	_	_
 428-1	TO080	428	_	_	1	torino	torino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-2	TO080	428	_	_	2	ma	ma	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
-428-3	TO080	428	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+428-3	TO080	428	_	_	3	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(66)
 428-4	TO080	428	_	_	4	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-5	TO080	428	_	_	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 428-6	TO080	428	_	_	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
