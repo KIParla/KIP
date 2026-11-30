@@ -1,6 +1,6 @@
-= Changelog
+# Changelog
 
-== v4.0.0 (2026-11-29)
+## v4.0.0 (2026-11-29)
 
 ### Breaking schema change (v2 `.vert.tsv`, 22 columns)
 
@@ -11,56 +11,56 @@
 - Unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`
 - Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`
 
-link:https://github.com/KIParla/KIP/compare/v3.0.4...v4.0.0[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.4...v4.0.0)
 
-== v4.0.0 (2026-11-29)
+## v4.0.0 (2026-11-29)
 
-=== What's Changed
+### What's Changed
 
 * **Breaking schema change (v2 `.vert.tsv`, 22 columns)**: renamed `jefferson_feats` to `transcription_feats`, moved `SpaceAfter=No` to the dedicated `space_after` column, added `sent_id`, `iu_id`, and `head` columns (`_` placeholders), removed deprecated `xpos` and `meta_label` columns, and unified pseudonymized `@` tokens under `type = linguistic` with `Anonymized=Yes` in `transcription_feats`.
 * Regenerated `tsv/`, `linear-enriched/`, `linear-orthographic/` (now including `@` pseudonymized tokens), and `csv-metadata.json`.
 
-link:https://github.com/KIParla/KIP/compare/v3.0.4...v4.0.0[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.4...v4.0.0)
 
-== v3.0.4 (2026-11-29)
+## v3.0.4 (2026-11-29)
 
-=== What's Changed
+### What's Changed
 
 * Added derived `study-level` column to `metadata/participants.tsv` (`phd` for `2-Professionals`, `university-degree-ongoing` for `0-Students`, `N/A` otherwise) and updated `csv-metadata.json`, `README.md`, and `docs/`.
 * Replaced legacy `_` placeholder values with `N/A` in `metadata/participants.tsv`.
 
-link:https://github.com/KIParla/KIP/compare/v3.0.3...v3.0.4[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.3...v3.0.4)
 
-== v3.0.3 (2026-11-29)
+## v3.0.3 (2026-11-29)
 
-=== What's Changed
+### What's Changed
 
 * Normalized all `cioé`, `cioe'`, and unaccented `cioe` variants (including reduced forms like `c(io)é`) to standard `cioè` across `tsv/`, `eaf/`, `linear-enriched/`, and `linear-orthographic/` (32 tokens updated).
 
-link:https://github.com/KIParla/KIP/compare/v3.0.2...v3.0.3[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.2...v3.0.3)
 
-== v3.0.2 (2026-11-29)
+## v3.0.2 (2026-11-29)
 
-=== What's Changed
+### What's Changed
 
 * *`pace` column in `tsv/`*: removed the bracketed span number `(N)` (aligning with the documented `Fast=<start>-<end>` / `Slow=<start>-<end>` format), fixed sequential extraction of `<...>` and `>...<` so words between two fast stretches are no longer marked `Slow` (nor words between two slow stretches marked `Fast`), and realigned character ranges to `form`.
 * `csv-metadata.json` regenerated.
 
-link:https://github.com/KIParla/KIP/compare/v3.0.1...v3.0.2[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.1...v3.0.2)
 
-== v3.0.1 (2026-10-27)
+## v3.0.1 (2026-10-27)
 
-=== What's changed in 3.0.1
+### What's changed in 3.0.1
 
 * *BOA1001*: transcription, spans and features of the `tsv/` file revised in the lemmatization project (orthographic corrections, token spans, prolongations, pace and overlaps); the schema is unchanged.
 
 .eaf and linear files regenerated.
 
-link:https://github.com/KIParla/KIP/compare/v3.0.0...v3.0.1[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v3.0.0...v3.0.1)
 
-== v3.0.0 (2026-10-18)
+## v3.0.0 (2026-10-18)
 
-=== What's changed in 3.0.0
+### What's changed in 3.0.0
 
 Major release: the `code_variation` column of the `tsv/` files changes format, so files read with the previous schema need updating.
 
@@ -72,19 +72,19 @@ Major release: the `code_variation` column of the `tsv/` files changes format, s
 
 .eaf, linear files, validation page and `csv-metadata.json` regenerated.
 
-link:https://github.com/KIParla/KIP/compare/v2.1.1...v3.0.0[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v2.1.1...v3.0.0)
 
-== v2.1.1 (2026-10-15)
+## v2.1.1 (2026-10-15)
 
-=== What's changed in 2.1.1
+### What's changed in 2.1.1
 
 * Unintelligible tokens: 10 unintelligible tokens written `((xxx))` in the original transcription (BOD1010, TOD1005, TOD1005bis) are now `(xxx)`, with form `xxx` and type `unknown` (they were typed `nonverbalbehavior` because of the double parentheses). `.eaf` and linear files regenerated.
 
-link:https://github.com/KIParla/KIP/compare/v2.1.0...v2.1.1[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v2.1.0...v2.1.1)
 
-== v2.1.0 (2026-10-15)
+## v2.1.0 (2026-10-15)
 
-=== What's changed in 2.1.0
+### What's changed in 2.1.0
 
 * EAF: new layered structure. Each speaker has the tiers `ref@<speaker>` (time-aligned transcription units, value = `tu_id`) and `tx@<speaker>` (enriched transcription, the only text read back). The derived word-level tiers are no longer in the files (they are generated on request). The files are valid against the official EAFv3.0 schema.
 * Stable ids: unit and token ids no longer change when an `.eaf` is edited and synchronized back to the `tsv/` file. Annotations that the `.eaf` cannot carry (lemma, POS, `Language=` labels) are kept.
@@ -92,11 +92,11 @@ link:https://github.com/KIParla/KIP/compare/v2.1.0...v2.1.1[Full Changelog]
 * Corrected unit texts: stray symbols (`°`, `>`, `<`) attached to the neighbouring word, glued words and punctuation inside words fixed, "H&M" spelled out as "aitch and em", detached `eh`/`ah` attached.
 * Automatic validation of the tables against the CSVW schema on every push.
 
-link:https://github.com/KIParla/KIP/compare/v2.0.0...v2.1.0[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v2.0.0...v2.1.0)
 
-== v2.0.0 (2026-10-11)
+## v2.0.0 (2026-10-11)
 
-=== What's changed in 2.0.0
+### What's changed in 2.0.0
 
 * Breaking: the `topic`, `participants-relationship` and `moderator` columns were removed from `metadata/conversations.tsv`
 * Breaking: the `variation` column of the `tsv/` files is now called `code_variation` and is a feature list holding all code_variation features of a token: `ContainsVariation=Yes|No` (unit level), `Code=Other|Unsure|Underspecified`, `Language=<ISO code>` and `Nonce=Yes`. It replaces the unit-level label (`none`/`some`/`unspecified`/`all`); `Language` and the `Variation=`/`Orthography=` features moved out of `jefferson_feats`
@@ -105,17 +105,17 @@ link:https://github.com/KIParla/KIP/compare/v2.0.0...v2.1.0[Full Changelog]
 * All files are UTF-8 (no BOM), LF line endings and Unicode NFC; `eaf/` is regenerated from `tsv/` (audio linked by relative path)
 * The 20 columns of the `tsv/` files are now fully documented, and `csv-metadata.json` and the enriched notation reference are updated
 
-link:https://github.com/KIParla/KIP/compare/v1.1.1...v2.0.0[Full Changelog]
+[Full Changelog](https://github.com/KIParla/KIP/compare/v1.1.1...v2.0.0)
 
-== v1.1.1 (2025-11-28)
+## v1.1.1 (2025-11-28)
 
 * Patch fix: intonation annotation values corrected in `jefferson_feats`
 
-== v1.1.0 (2025-11-28)
+## v1.1.0 (2025-11-28)
 
 * Major fix: wrong speaker attribution in linear-jefferson and linear-orthographic
 * Minor fix: empty turns in linear-orthographic were removed
 
-== v1.0.0 (2025-10-07)
+## v1.0.0 (2025-10-07)
 
 * First release
