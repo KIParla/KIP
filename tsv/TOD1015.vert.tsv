@@ -7404,7 +7404,7 @@ token_id	speaker	tu_id	sent_id	iu_id	id	span	form	lemma	upos	feats	head	deprel	t
 767-13	TO069	767	_	_	13	europea	europea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-14	TO069	767	_	_	14	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 767-15	TO069	767	_	_	15	analfabeta.	analfabeta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=3383.675	_	_	_	_
-768-0	TO069	768	_	_	0	'sti	'sti	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=3383.956	_	_	_	_
+768-0	TO069	768	_	_	0	sti	sti	_	_	_	_	_	linguistic	_	_	_	Begin=3383.956	_	_	_	_
 768-1	TO069	768	_	_	1	libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 768-2	TO069	768	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 768-3	TO069	768	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
