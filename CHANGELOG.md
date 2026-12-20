@@ -1,5 +1,12 @@
 # Changelog
 
+## v4.2.0 (2026-12-20)
+
+### Highlights
+- Resolved split-word continuations (`Continues=<token_id>`, 4 cases) and cross-speaker co-completions (`CoCompletes=<token_id>`, 12 cases), and updated the CSVW schema (`csv-metadata.json`).
+- Normalized apheretic demonstrative forms (`'sto`/`'sta`/`'sti`/`'ste`/`'sti~` -> `sto`/`sta`/`sti`/`ste`/`sti~`) and `'ndo` -> `ndo` across 28 conversations (preserving existing lemma/UPOS annotations).
+- Regenerated affected layered EAF and linear files.
+
 ## v4.1.0 (2026-12-04)
 
 ### Highlights
